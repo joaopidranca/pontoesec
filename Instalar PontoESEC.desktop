@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Instalar PontoESEC
+Exec=sh -c "exec bash \\"\\$(dirname \\"\\$0\\")/instalar.sh\\"" %k
+Icon=system-software-install
+Terminal=true
