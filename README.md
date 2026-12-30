@@ -12,3 +12,9 @@ Fica instalado para todas as contas do computador.
 ## Publicar uma versão nova
 
 Mudar `VERSAO` em `ajuda.py` e correr `bash publicar.sh "o que mudou"`.
+
+## Numeração das versões (X.Y.Z)
+
+- **X:** quem usa tem de reaprender, ou algo antigo deixa de funcionar.
+- **Y:** há uma função ou forma de usar nova.
+- **Z:** correções e melhorias.

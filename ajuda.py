@@ -1,7 +1,7 @@
 """Manual de instruções que abre com o botão "?"."""
 from pathlib import Path
 
-VERSAO = "v1.1.6"    # formato 1.1.x
+VERSAO = "v1.1.6"    # X.Y.Z, ver README.md
 
 from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QTextBrowser, QVBoxLayout
 
